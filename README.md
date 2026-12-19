@@ -21,6 +21,6 @@ I build fast, scalable full-stack apps with React, Next.js and Node.js.
 
 Open `index.html` directly in any modern web browser. No installation is required.
 
-## Assignment Screenshot
+## UI Screenshot
 
-![Screenshot of the assignment prompt and initial response](Screenshot%202026-12-19%20170649.jpg)
+![Responsive personal profile webpage with the technical skills accordion](profile-preview.png)
